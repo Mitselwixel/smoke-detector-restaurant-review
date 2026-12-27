@@ -2,6 +2,8 @@
 
 Writes one line: a scathing restaurant review of a burnt dinner, told by
 the kitchen smoke detector that watched it happen and screamed through it.
+The gag is the blame shift every home cook recognises: the alarm did its
+job at full volume, and still got waved at with a tea towel like the fire.
 """
 
 import os
